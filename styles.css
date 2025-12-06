@@ -1,0 +1,186 @@
+/* ---------------------
+   GLOBAL
+---------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Times New Roman', serif; /* Changement de police */
+    background-color: #f1f8f1; /* Beige clair, couleur terre douce */
+    color: #3c3c3c; /* Gris doux */
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* ---------------------
+   HEADER
+---------------------- */
+.header {
+    width: 100%;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    background-color: rgba(255, 255, 255, 0.8);
+    z-index: 1000;
+    backdrop-filter: blur(10px);
+}
+
+.logo {
+    font-size: 2.2rem;
+    font-weight: 600;
+    color: #597b4b; /* Vert doux */
+}
+
+.logo span {
+    color: #a1b647; /* Jaune doux, rappel de la nature */
+}
+
+.nav a {
+    margin-left: 30px;
+    color: #3c3c3c;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: color 0.3s;
+}
+
+.nav a:hover {
+    color: #597b4b;
+}
+
+/* ---------------------
+   HERO SECTION
+---------------------- */
+.hero {
+    height: 100vh;
+    background: url("nature-banner.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;
+    background-attachment: fixed;
+}
+
+.hero-content h1 {
+    font-size: 4.5rem;
+    color: #4a6f3b; /* Vert foncé pour une meilleure visibilité */
+    letter-spacing: 5px;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3); /* Ombre douce pour améliorer la lisibilité */
+}
+
+.hero-content p {
+    font-size: 1.4rem;
+    margin: 20px 0;
+    color: #8a9a5b; /* Vert doux clair pour la phrase sous le grand titre */
+    font-style: italic; /* Effet italique pour plus d'élégance */
+}
+
+.btn {
+    background-color: #a1b647;
+    color: #fff;
+    padding: 12px 30px;
+    font-size: 1.2rem;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #7f9b3d;
+}
+
+/* ---------------------
+   GALERIE
+---------------------- */
+.gallery-section {
+    padding: 80px 50px;
+    background-color: #e5f2e5; /* Vert pastel très doux */
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.img-box {
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .4s ease, filter .4s ease;
+    border-radius: 10px;
+}
+
+.img-box img:hover {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+}
+
+/* ---------------------
+   BIOGRAPHIE
+---------------------- */
+.bio-section {
+    padding: 80px 100px;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+.bio-section p {
+    max-width: 800px;
+    margin: auto;
+    font-size: 1.2rem;
+    opacity: 0.8;
+    line-height: 1.7;
+}
+
+/* ---------------------
+   CONTACT
+---------------------- */
+.contact-section {
+    padding: 80px 50px;
+    background-color: #fff;
+    text-align: center;
+}
+
+.socials a {
+    display: inline-block;
+    margin: 15px;
+    padding: 12px 22px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    color: #fff;
+    transition: 0.3s;
+}
+
+.wa { background: #25D366; }
+.yt { background: #FF0000; }
+.fb { background: #1877F2; }
+.tk { background: #000; }
+.ln { background: #0A66C2; }
+
+.socials a:hover {
+    opacity: 0.8;
+}
+
+/* ---------------------
+   FOOTER
+---------------------- */
+.footer {
+    padding: 20px;
+    background-color: #597b4b; /* Vert naturel */
+    text-align: center;
+    color: #fff;
+}
